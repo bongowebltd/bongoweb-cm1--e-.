@@ -1,0 +1,8 @@
+{
+  "name": "BongoWeb-cm1-(E)",
+  "description": "MenStyle — পুরুষদের আধুনিক ও স্টাইলিশ পোশাক | প্রিমিয়াম পাঞ্জাবি, শার্ট, টি-শার্ট, পোলো ও প্যান্ট।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
